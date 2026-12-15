@@ -348,13 +348,11 @@
         '<div class="plan-top">' +
           '<div style="flex:1;min-width:0">' +
             '<h3 class="plan-name">' + esc(p.patientName) + '</h3>' +
-            '<div class="plan-sub">' + ar(today.done) + ' من ' + ar(today.total) + ' النهاردة' +
-              (p.lastTickAt ? ' · آخر متابعة ' + esc(timeAgo(p.lastTickAt)) : ' · لسه ما بدأش') + '</div>' +
+            '<div class="plan-sub">' + ar(today.done) + ' من ' + ar(today.total) + ' تمارين النهاردة</div>' +
+            '<div class="plan-sub" style="opacity:.75">' +
+              (p.lastTickAt ? 'آخر متابعة ' + esc(timeAgo(p.lastTickAt)) : 'لسه ما بدأش') + '</div>' +
           '</div>' +
           '<span class="chip' + (p.active ? '' : ' chip-soft') + '">' + (p.active ? 'شغّال' : 'متوقف') + '</span>' +
-          '<button class="icon-btn danger" data-act="del" aria-label="حذف">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg>' +
-          '</button>' +
         '</div>' +
         weekDots(p.week) +
         '<div class="plan-actions">' +
@@ -362,6 +360,9 @@
           '<button class="btn btn-sm btn-ghost" data-act="wa">واتساب</button>' +
           '<button class="btn btn-sm btn-ghost" data-act="progress">المتابعة</button>' +
           '<button class="btn btn-sm btn-ghost" data-act="edit">تعديل</button>' +
+          '<button class="icon-btn danger" data-act="del" aria-label="حذف">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg>' +
+          '</button>' +
         '</div>' +
       '</div>';
     }).join('');
@@ -370,12 +371,12 @@
   function timeAgo(iso) {
     var diff = Date.now() - new Date(iso).getTime();
     var mins = Math.round(diff / 60000);
-    if (mins < 1) return 'دلوقتي';
-    if (mins < 60) return 'من ' + ar(mins) + ' دقيقة';
+    if (mins < 1) return 'حالاً';
+    if (mins < 60) return 'قبل ' + ar(mins) + ' دقيقة';
     var hours = Math.round(mins / 60);
-    if (hours < 24) return 'من ' + ar(hours) + ' ساعة';
+    if (hours < 24) return 'قبل ' + ar(hours) + ' ساعة';
     var days = Math.round(hours / 24);
-    return 'من ' + ar(days) + ' يوم';
+    return 'قبل ' + ar(days) + ' يوم';
   }
 
   function copyText(text) {

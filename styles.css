@@ -285,7 +285,9 @@ a { color: var(--teal); }
 .plan-top { display: flex; align-items: flex-start; gap: 10px; }
 .plan-name { font-weight: 700; font-size: 17.5px; margin: 0; }
 .plan-sub { font-size: 13.5px; color: var(--muted); }
-.plan-actions { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+.plan-actions { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; align-items: center; }
+.plan-actions .btn { flex: 1 1 42%; }
+.plan-actions .icon-btn { flex: none; }
 
 .fab {
   position: fixed; inset-inline-end: 18px; bottom: 18px; z-index: 30;
