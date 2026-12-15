@@ -7,9 +7,7 @@
   try { code = localStorage.getItem(CODE_KEY) || ''; } catch (e) {}
 
   var state = { exercises: [], plans: [], tab: 'lib' };
-  var AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';
-
-  function ar(v) { return String(v == null ? '' : v).replace(/[0-9]/g, function (d) { return AR_DIGITS[+d]; }); }
+  function ar(v) { return String(v == null ? '' : v); }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -131,13 +129,15 @@
     var bits = [];
     if (ex.sets) bits.push(ar(ex.sets) + ' مجموعات');
     if (ex.reps) bits.push(ar(ex.reps) + ' تكرار');
-    if (ex.hold) bits.push('ثبات ' + ar(ex.hold) + 'ث');
+    if (ex.hold) bits.push('ثبات ' + ar(ex.hold) + ' ث');
     if (!bits.length) bits.push('بدون تفاصيل');
     return bits.join(' · ');
   }
 
   function renderLibrary() {
-    libCount.textContent = state.exercises.length ? ar(state.exercises.length) + ' تمرين في المكتبة' : '';
+    libCount.textContent = state.exercises.length
+      ? (state.exercises.length === 1 ? 'تمرين واحد في المكتبة' : ar(state.exercises.length) + ' تمارين في المكتبة')
+      : '';
     if (!state.exercises.length) {
       libList.innerHTML = '<div class="card empty"><b>المكتبة فاضية</b>ابدأ بإضافة أول تمرين، وصوّر الحركة بالموبايل واكتب شرحها.</div>';
       return;
@@ -335,7 +335,9 @@
   }
 
   function renderPlans() {
-    plansCount.textContent = state.plans.length ? ar(state.plans.length) + ' مريض' : '';
+    plansCount.textContent = state.plans.length
+      ? (state.plans.length === 1 ? 'مريض واحد' : ar(state.plans.length) + ' مرضى')
+      : '';
     if (!state.plans.length) {
       planList.innerHTML = '<div class="card empty"><b>مفيش مرضى لسه</b>اعمل برنامج لمريض، وابعت له الرابط على واتساب.</div>';
       return;
@@ -350,6 +352,9 @@
               (p.lastTickAt ? ' · آخر متابعة ' + esc(timeAgo(p.lastTickAt)) : ' · لسه ما بدأش') + '</div>' +
           '</div>' +
           '<span class="chip' + (p.active ? '' : ' chip-soft') + '">' + (p.active ? 'شغّال' : 'متوقف') + '</span>' +
+          '<button class="icon-btn danger" data-act="del" aria-label="حذف">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg>' +
+          '</button>' +
         '</div>' +
         weekDots(p.week) +
         '<div class="plan-actions">' +
@@ -357,9 +362,6 @@
           '<button class="btn btn-sm btn-ghost" data-act="wa">واتساب</button>' +
           '<button class="btn btn-sm btn-ghost" data-act="progress">المتابعة</button>' +
           '<button class="btn btn-sm btn-ghost" data-act="edit">تعديل</button>' +
-          '<button class="icon-btn danger" data-act="del" aria-label="حذف" style="margin-inline-start:auto">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg>' +
-          '</button>' +
         '</div>' +
       '</div>';
     }).join('');

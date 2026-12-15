@@ -26,16 +26,15 @@
     offline: document.getElementById('offline'),
   };
 
-  var AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';
-  function ar(value) {
-    return String(value).replace(/[0-9]/g, function (d) { return AR_DIGITS[+d]; });
-  }
+  // أرقام لاتينية: أوضح على الموبايل ومتاحة في كل الخطوط
+  function ar(value) { return String(value == null ? '' : value); }
 
   function fmtDate(iso) {
     try {
       var d = iso ? new Date(iso + 'T12:00:00') : new Date();
       return new Intl.DateTimeFormat('ar-EG', {
         weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Africa/Cairo',
+        numberingSystem: 'latn',
       }).format(d);
     } catch (e) { return ''; }
   }

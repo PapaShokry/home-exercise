@@ -316,8 +316,8 @@ a { color: var(--teal); }
   padding: 22px; background: #fff; color: var(--teal); cursor: pointer;
   text-align: center;
 }
-.picker.has-img { padding: 0; border-style: solid; overflow: hidden; }
-.picker img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+.picker.has-img { padding: 0; border-style: solid; overflow: hidden; display: block; }
+.picker.has-img img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; display: block; }
 .picker small { color: var(--muted); font-size: 13px; }
 
 .pick-row {
