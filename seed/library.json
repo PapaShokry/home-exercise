@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "exercises": [
+    {
+      "id": "arms-up",
+      "name": "رفع الذراعين للأمام",
+      "sets": "3",
+      "reps": "10",
+      "hold": "",
+      "notes": "قف وضهرك مستقيم والمسافة بين رجليك بعرض الحوض. ارفع الذراعين للأمام ببطء لحد ما يبقوا في مستوى الكتف، وارجع ببطء. خُد نفس شهيق وإنت بترفع، وزفير وإنت بتنزل. لو حسّيت بوجع في الكتف وقّف.",
+      "image": {
+        "mime": "image/svg+xml",
+        "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzc1IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM3NSIgcm9sZT0iaW1nIj4KPHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzNzUiIGZpbGw9IiNlYWYzZjEiLz4KPGVsbGlwc2UgY3g9IjMwMCIgY3k9IjMyMCIgcng9IjIwNSIgcnk9IjE1IiBmaWxsPSIjZGNlYmU3Ii8+CjxsaW5lIHgxPSI3MCIgeTE9IjMxMiIgeDI9IjUzMCIgeTI9IjMxMiIgc3Ryb2tlPSIjYzlkZmRhIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8ZyBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMTciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTAwIiByPSIyMiIgZmlsbD0iIzBmNzY2ZSIgc3Ryb2tlPSJub25lIi8+PHBhdGggZD0iTTMwMCAxMjYgTDMwMCAyMDYiLz48cGF0aCBkPSJNMzAwIDIwNiBMMjc2IDI1OCBMMjcyIDMwNiIvPjxwYXRoIGQ9Ik0zMDAgMjA2IEwzMjYgMjU4IEwzMzAgMzA2Ii8+PHBhdGggZD0iTTMwMCAxMzQgTDM1MCAxMjAgTDM5NCAxMDgiLz48cGF0aCBkPSJNMzAwIDE0NCBMMzQ2IDEzMiBMMzg4IDEyMiIvPjwvZz48cGF0aCBkPSJNNDI0IDE1MCBRNDYyIDExOCA0NDggNzgiIHN0cm9rZT0iI2Y1OWUwYiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiIG9wYWNpdHk9IjAuOTUiLz48cGF0aCBkPSJNNDQ0IDYyIGwtMTYgMjQgbDI2IDIgeiIgZmlsbD0iI2Y1OWUwYiIgb3BhY2l0eT0iMC45NSIvPgo8L3N2Zz4="
+      }
+    },
+    {
+      "id": "bridge",
+      "name": "تمرين الجسر",
+      "sets": "3",
+      "reps": "12",
+      "hold": "5",
+      "notes": "نام على ضهرك والركبتين مثنيين والقدمين على الأرض. اضغط بكعبيك وارفع الحوض لفوق لحد ما جسمك يبقى خط مستقيم من الكتف للركبة. اثبت ٥ ثواني، وانزل ببطء. متخلّيش وسطك يتهدّل.",
+      "image": {
+        "mime": "image/svg+xml",
+        "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzc1IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM3NSIgcm9sZT0iaW1nIj4KPHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzNzUiIGZpbGw9IiNlYWYzZjEiLz4KPGVsbGlwc2UgY3g9IjMwMCIgY3k9IjMyMCIgcng9IjIwNSIgcnk9IjE1IiBmaWxsPSIjZGNlYmU3Ii8+CjxyZWN0IHg9IjExMiIgeT0iMjk3IiB3aWR0aD0iMzg4IiBoZWlnaHQ9IjEzIiByeD0iNiIgZmlsbD0iI2NmZTNkZiIvPgo8bGluZSB4MT0iNzAiIHkxPSIzMTIiIHgyPSI1MzAiIHkyPSIzMTIiIHN0cm9rZT0iI2M5ZGZkYSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPGcgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjE3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiPjxjaXJjbGUgY3g9IjE3MiIgY3k9IjI3OCIgcj0iMjIiIGZpbGw9IiMwZjc2NmUiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik0xOTYgMjg4IEwzMzAgMjM2Ii8+PHBhdGggZD0iTTMzMCAyMzYgTDM5MiAxOTIiLz48cGF0aCBkPSJNMzkyIDE5MiBMNDE2IDMwNCIvPjxwYXRoIGQ9Ik0yMDQgMjkyIEwyODYgMzAyIi8+PC9nPjxwYXRoIGQ9Ik0zMzYgMTk2IEwzMzYgMTQ4IiBzdHJva2U9IiNmNTllMGIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIiBvcGFjaXR5PSIwLjk1Ii8+PHBhdGggZD0iTTMzNiAxMzQgbC0xMyAyMiBsMjYgMCB6IiBmaWxsPSIjZjU5ZTBiIiBvcGFjaXR5PSIwLjk1Ii8+Cjwvc3ZnPg=="
+      }
+    },
+    {
+      "id": "calf-stretch",
+      "name": "تمدد ربلة الساق",
+      "sets": "3",
+      "reps": "",
+      "hold": "30",
+      "notes": "قف قدام حيطة وحط إيديك عليها. ارجع برجلك اليمين لورا وخلّي الكعب على الأرض والركبة مستقيمة. ميل جسمك لقدام لحد ما تحس بشد في ربلة الرجل اللي لورا. اثبت ٣٠ ثانية وكرّر للرجل التانية.",
+      "image": {
+        "mime": "image/svg+xml",
+        "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzc1IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM3NSIgcm9sZT0iaW1nIj4KPHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzNzUiIGZpbGw9IiNlYWYzZjEiLz4KPGVsbGlwc2UgY3g9IjMwMCIgY3k9IjMyMCIgcng9IjIwNSIgcnk9IjE1IiBmaWxsPSIjZGNlYmU3Ii8+CjxsaW5lIHgxPSI3MCIgeTE9IjMxMiIgeDI9IjUzMCIgeTI9IjMxMiIgc3Ryb2tlPSIjYzlkZmRhIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8bGluZSB4MT0iNDc4IiB5MT0iODYiIHgyPSI0NzgiIHkyPSIzMTIiIHN0cm9rZT0iI2I5ZDRjZiIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iNTAyIiB5MT0iODYiIHgyPSI1MDIiIHkyPSIzMTIiIHN0cm9rZT0iI2NmZTNkZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1kYXNoYXJyYXk9IjEwIDEyIi8+PGcgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjE3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiPjxjaXJjbGUgY3g9IjQzMiIgY3k9IjE0MiIgcj0iMjIiIGZpbGw9IiMwZjc2NmUiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik00MjQgMTcyIEw0MDQgMjUyIi8+PHBhdGggZD0iTTQwNCAyNTIgTDQxOCAyODAgTDQyNiAzMDgiLz48cGF0aCBkPSJNNDA0IDI1MiBMMzUwIDI4MCBMMzAyIDMwNiIvPjxwYXRoIGQ9Ik00MjQgMTc4IEw0NzIgMTY4Ii8+PHBhdGggZD0iTTQyNiAxOTAgTDQ3MiAxODQiLz48L2c+PHBhdGggZD0iTTMwMCAzMzIgTDM1NiAzMzIiIHN0cm9rZT0iI2Y1OWUwYiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiIG9wYWNpdHk9IjAuOTUiLz48cGF0aCBkPSJNMzY4IDMzMiBsLTIwIC0xMSBsMCAyMiB6IiBmaWxsPSIjZjU5ZTBiIiBvcGFjaXR5PSIwLjk1Ii8+Cjwvc3ZnPg=="
+      }
+    },
+    {
+      "id": "leg-raise",
+      "name": "رفع الساق المستقيمة",
+      "sets": "3",
+      "reps": "10",
+      "hold": "2",
+      "notes": "نام على ضهرك والرجل التانية مثنية. شدّ الرجل المستقيمة لفوق لحد ما تبقى في مستوى الرجل التانية، واثبت ثانيتين، وانزل ببطء. خلّي وسطك ثابت على الأرض ومتلفّهوش.",
+      "image": {
+        "mime": "image/svg+xml",
+        "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzc1IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM3NSIgcm9sZT0iaW1nIj4KPHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzNzUiIGZpbGw9IiNlYWYzZjEiLz4KPGVsbGlwc2UgY3g9IjMwMCIgY3k9IjMyMCIgcng9IjIwNSIgcnk9IjE1IiBmaWxsPSIjZGNlYmU3Ii8+CjxyZWN0IHg9IjExMiIgeT0iMjk3IiB3aWR0aD0iMzg4IiBoZWlnaHQ9IjEzIiByeD0iNiIgZmlsbD0iI2NmZTNkZiIvPgo8bGluZSB4MT0iNzAiIHkxPSIzMTIiIHgyPSI1MzAiIHkyPSIzMTIiIHN0cm9rZT0iI2M5ZGZkYSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPGcgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjE3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiPjxjaXJjbGUgY3g9IjE1MiIgY3k9IjI3NCIgcj0iMjIiIGZpbGw9IiMwZjc2NmUiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik0xODAgMjg0IEwzMzAgMjg4Ii8+PHBhdGggZD0iTTMzMCAyODggTDQwMCAyNDAgTDQ1MiAxOTgiLz48cGF0aCBkPSJNMzMwIDI4OCBMNDAwIDMwMCBMNDYyIDMwNCIvPjxwYXRoIGQ9Ik0xOTIgMjkyIEwyODIgMzAwIi8+PC9nPjxwYXRoIGQ9Ik00NzAgMTcyIEw0OTggMTM0IiBzdHJva2U9IiNmNTllMGIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIiBvcGFjaXR5PSIwLjk1Ii8+PHBhdGggZD0iTTUwNiAxMjAgbC0yNCAxMiBsMjAgMTQgeiIgZmlsbD0iI2Y1OWUwYiIgb3BhY2l0eT0iMC45NSIvPgo8L3N2Zz4="
+      }
+    },
+    {
+      "id": "wall-pushup",
+      "name": "الضغط على الحائط",
+      "sets": "3",
+      "reps": "10",
+      "hold": "",
+      "notes": "قف على بعد خطوة من الحيطة وحط كفّيك على الحيطة في مستوى الكتف. اثني الكوعين ببطء لحد ما تقرّب من الحيطة، وارجع. خلّي جسمك مستقيم من الكتف للكعب.",
+      "image": {
+        "mime": "image/svg+xml",
+        "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzc1IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM3NSIgcm9sZT0iaW1nIj4KPHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzNzUiIGZpbGw9IiNlYWYzZjEiLz4KPGVsbGlwc2UgY3g9IjMwMCIgY3k9IjMyMCIgcng9IjIwNSIgcnk9IjE1IiBmaWxsPSIjZGNlYmU3Ii8+CjxsaW5lIHgxPSI3MCIgeTE9IjMxMiIgeDI9IjUzMCIgeTI9IjMxMiIgc3Ryb2tlPSIjYzlkZmRhIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8bGluZSB4MT0iNDk0IiB5MT0iODYiIHgyPSI0OTQiIHkyPSIzMTIiIHN0cm9rZT0iI2I5ZDRjZiIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iNTE4IiB5MT0iODYiIHgyPSI1MTgiIHkyPSIzMTIiIHN0cm9rZT0iI2NmZTNkZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1kYXNoYXJyYXk9IjEwIDEyIi8+PGcgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjE3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiPjxjaXJjbGUgY3g9IjQ0MiIgY3k9IjE2NiIgcj0iMjIiIGZpbGw9IiMwZjc2NmUiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik00NDQgMTk2IEw0MTQgMjY2Ii8+PHBhdGggZD0iTTQxNCAyNjYgTDM3MiAyOTAgTDMzMCAzMDgiLz48cGF0aCBkPSJNNDQ0IDIwMCBMNDY4IDIxNiBMNDkyIDIwMCIvPjxwYXRoIGQ9Ik00NDYgMjEyIEw0NzAgMjI4IEw0OTIgMjEyIi8+PC9nPjxwYXRoIGQ9Ik00NDggMTM2IEw0ODIgMTM2IiBzdHJva2U9IiNmNTllMGIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIiBvcGFjaXR5PSIwLjk1Ii8+PHBhdGggZD0iTTQ5NiAxMzYgbC0yMCAtMTIgbDAgMjQgeiIgZmlsbD0iI2Y1OWUwYiIgb3BhY2l0eT0iMC45NSIvPgo8L3N2Zz4="
+      }
+    }
+  ]
+}

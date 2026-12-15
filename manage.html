@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<meta name="robots" content="noindex, nofollow">
+<title>لوحة المعالج — تماريني</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Cpath d='M20 40l8-16 6 12 4-6 6 10' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- تسجيل دخول المعالج -->
+<div class="login-wrap" id="login">
+  <div class="card login-card">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l4-9 3 6 2-3 3 6"/></svg>
+      </div>
+      <div><div class="brand-name">تماريني</div><div class="brand-sub">لوحة المعالج</div></div>
+    </div>
+    <h1>دخول المعالج</h1>
+    <p>اكتب رمز الدخول مرة واحدة، والجهاز هيفضل فاكره.</p>
+    <div class="field">
+      <input class="input" id="code" type="password" inputmode="text" autocomplete="current-password" placeholder="رمز الدخول">
+      <div class="hint" id="loginHint"></div>
+    </div>
+    <button class="btn btn-block" id="loginBtn">دخول</button>
+  </div>
+</div>
+
+<!-- لوحة التحكم -->
+<div class="wrap" id="console" style="display:none">
+  <div class="m-head">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l4-9 3 6 2-3 3 6"/></svg>
+      </div>
+      <div><div class="brand-name" style="font-size:18px">تماريني</div><div class="brand-sub">لوحة المعالج</div></div>
+    </div>
+    <div class="spacer"></div>
+    <button class="icon-btn" id="logout" title="خروج" aria-label="خروج">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+    </button>
+  </div>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tabLib" aria-selected="true">التمارين</button>
+    <button role="tab" id="tabPlans" aria-selected="false">المرضى</button>
+  </div>
+
+  <div id="panelLib">
+    <div class="row" style="margin-bottom:12px">
+      <div class="small muted" id="libCount"></div>
+      <div class="spacer"></div>
+      <button class="btn btn-sm btn-soft" id="addEx">+ تمرين جديد</button>
+    </div>
+    <div class="list" id="libList"></div>
+  </div>
+
+  <div id="panelPlans" class="hidden">
+    <div class="row" style="margin-bottom:12px">
+      <div class="small muted" id="plansCount"></div>
+      <div class="spacer"></div>
+      <button class="btn btn-sm btn-soft" id="addPlan">+ مريض جديد</button>
+    </div>
+    <div class="list" id="planList"></div>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast"><span></span></div>
+
+<script src="/manage.js"></script>
+</body>
+</html>

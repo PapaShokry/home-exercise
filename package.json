@@ -1,0 +1,9 @@
+{
+  "name": "home-exercise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "تماريني — Arabic home exercise programme for physiotherapy patients",
+  "engines": {
+    "node": ">=20"
+  }
+}
