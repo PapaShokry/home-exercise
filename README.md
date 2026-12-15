@@ -4,8 +4,10 @@
 والمريض يفتح رابط البرنامج على موبايله **بدون تسجيل دخول** ويعلّم على كل تمرين خلّصه،
 والمعالج يشوف المتابعة يوم بيوم.
 
-- تطبيق المريض: `https://<app>/p/<token>`
-- لوحة المعالج: `https://<app>/manage`
+**النسخة الشغّالة:** https://home-exercise-eight.vercel.app
+
+- تطبيق المريض: `https://home-exercise-eight.vercel.app/p/<token>`
+- لوحة المعالج: `https://home-exercise-eight.vercel.app/manage`
 - بيانات: مستودع خاص `PapaShokry/home-exercise-data` (مكتبة التمارين + ملف لكل مريض)
 
 ## إزاي بيشتغل
