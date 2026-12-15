@@ -360,9 +360,6 @@
           '<button class="btn btn-sm btn-ghost" data-act="wa">واتساب</button>' +
           '<button class="btn btn-sm btn-ghost" data-act="progress">المتابعة</button>' +
           '<button class="btn btn-sm btn-ghost" data-act="edit">تعديل</button>' +
-          '<button class="icon-btn danger" data-act="del" aria-label="حذف">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg>' +
-          '</button>' +
         '</div>' +
       '</div>';
     }).join('');
